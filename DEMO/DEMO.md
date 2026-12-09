@@ -38,6 +38,24 @@ Assessing 200 entries from ssh_auth_log.txt ...
 Wrote triage_results.csv
 Wrote rule.txt
 ```
-1. Install and configure
-    ![Step 1 screenshot](1-1.png)
-   
+1. Install and configure:
+![Step 1 screenshot](Demo%20Images/1-1.png)
+Replace with your own.
+![Step 1-2 screenshot](Demo%20Images/1-2.png)
+
+2. Show the help:
+![Step 2 screenshot](Demo%20Images/2-1.png)
+
+3.
+![Step 3 screenshot](Demo%20Images/3-1.png)
+
+4.
+![Step 4 screenshot](Demo%20Images/4-1.png)
+
+3.
+![Step 5 screenshot](Demo%20Images/5-1.png)
+
+6.
+![Step 6 screenshot](Demo%20Images/6-1.png)
+
+logtriage.py reads a security log file, asks a coding model to classify each entry by threat level and a one-sentence reason, prints a summary, saves the results, and can generate a detection rule from the findings. What I'll look into doing is adding a notice or some sort of progress indicator when it goes through larger reports.
