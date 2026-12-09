@@ -5,8 +5,6 @@ A short walkthrough of the tool running end to end.
 1. Install and configure:
    ```
    pip install -r requirements.txt
-   ![screenshot](1-1.png)
-
    export QWEN_BASE_URL="http://your-server:8000/v1"
    export QWEN_API_KEY="your-api-key"
    ```
@@ -40,3 +38,6 @@ Assessing 200 entries from ssh_auth_log.txt ...
 Wrote triage_results.csv
 Wrote rule.txt
 ```
+1. Install and configure
+    ![Step 1 screenshot](1-1.png)
+   
