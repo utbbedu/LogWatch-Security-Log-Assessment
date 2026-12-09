@@ -5,7 +5,7 @@ A short walkthrough of the tool running end to end.
 1. Install and configure:
    ```
    pip install -r requirements.txt
-   <img width="939" height="666" alt="1-1" src="https://github.com/user-attachments/assets/d98b4189-d75e-42af-9301-464f78e587a1" />
+   ![screenshot](1-1.png)
 
    export QWEN_BASE_URL="http://your-server:8000/v1"
    export QWEN_API_KEY="your-api-key"
